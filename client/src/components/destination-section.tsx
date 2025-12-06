@@ -58,14 +58,14 @@ export function DestinationSection({ destination, videoSrc }: DestinationSection
           >
             {/* Country Title with Background Highlight */}
             <div>
-              <h2 className="text-7xl md:text-9xl font-serif font-bold text-white tracking-tight leading-none inline bg-black/40 backdrop-blur-sm px-4 py-2 decoration-clone box-decoration-clone">
+              <h2 className="text-5xl md:text-9xl font-serif font-bold text-white tracking-tight leading-none inline bg-black/40 backdrop-blur-sm px-4 py-2 decoration-clone box-decoration-clone">
                 {destination.country}
               </h2>
             </div>
             
             {/* Tagline with Background Highlight */}
             <div>
-              <p className="text-2xl md:text-4xl text-white font-light font-serif italic inline bg-black/40 backdrop-blur-sm px-4 py-2 decoration-clone box-decoration-clone">
+              <p className="text-xl md:text-4xl text-white font-light font-serif italic inline bg-black/40 backdrop-blur-sm px-4 py-2 decoration-clone box-decoration-clone">
                 {destination.title}
               </p>
             </div>
