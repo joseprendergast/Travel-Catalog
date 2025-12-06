@@ -1,0 +1,138 @@
+# Travel Catalog Website Build Prompt
+
+Create a stunning, immersive travel catalog website showcasing 5 premier destinations with full-screen background videos and elegant overlays. This should be a premium, modern single-page experience.
+
+## Core Requirements
+
+### Technical Foundation
+- Build as a single-page React application with smooth scroll navigation
+- Full-screen video backgrounds for each country section (100vh height)
+- Responsive design that works seamlessly on desktop, tablet, and mobile
+- Smooth transitions between sections with parallax effects
+- Navigation menu that remains accessible and highlights current section
+- Performance-optimized video loading (lazy load off-screen videos)
+
+### Design Aesthetic
+- **Modern & Cinematic**: Think high-end travel magazine meets luxury booking platform
+- **Typography**: Bold, elegant headings with clean sans-serif body text
+- **Color Palette**: Use subtle overlays (dark gradients) to ensure text readability over videos
+- **Animations**: Subtle fade-ins for text as sections scroll into view
+- **Glass-morphism effects**: For text containers over videos (frosted glass appearance)
+
+## Video Content & Generation
+
+**CRITICAL REQUIREMENT**: You MUST generate actual AI video content for each country using an AI video generation model. These should be real, high-quality video files (not Canvas animations or CSS), created based on the detailed descriptions below. Each video should be generated to loop seamlessly and serve as the full-screen background.
+
+### 1. USA - New York City Nightscape
+**AI Video Generation Prompt**: "Cinematic nighttime aerial drone footage sweeping over Manhattan's illuminated skyline, skyscrapers glowing with golden lights against a dark blue night sky, grid pattern of street lights below, slow smooth horizontal pan from left to right showing Empire State Building and One World Trade Center, ultra high definition, professional travel documentary style"
+- **Duration**: 30 seconds, seamless loop
+- **Mood**: Energetic, ambitious, cosmopolitan
+- **Overlay Text**: "USA - Where Dreams Touch the Sky"
+- **Value-to-Price Description**: "America delivers incredible diversity and iconic experiences. From world-class museums to natural wonders, you get unforgettable memories at every budget level. New York alone offers more free attractions and cultural experiences than most countries combined."
+- **Excitement Hook**: "Stand beneath skyscrapers that pierce the clouds, feel the energy of Times Square at midnight, and taste cuisines from every corner of the globe—all in one electric city that never sleeps."
+- **Favorite City**: New York
+- **Favorite Meal**: New York Empire Steak (https://maps.app.goo.gl/[ADD_LINK])
+- **Description**: "From coast to coast, experience the diversity of American innovation, natural wonders, and cultural melting pots that define a nation of endless possibilities."
+
+### 2. Brazil - Rio de Janeiro Sunrise
+**AI Video Generation Prompt**: "Cinematic drone footage arcing around Christ the Redeemer statue at golden hour sunrise, starting from behind the statue and rotating to front view, warm orange and pink sky, Copacabana beach curve and Sugarloaf Mountain visible in distance, ocean sparkling with morning light, smooth gimbal movement, breathtaking aerial perspective, 4K travel cinematography"
+- **Duration**: 35 seconds, seamless loop
+- **Mood**: Uplifting, spiritual, vibrant
+- **Overlay Text**: "Brazil - Where Rhythm Meets Paradise"
+- **Value-to-Price Description**: "Brazil is one of South America's best value destinations. Your dollar stretches far for beachfront accommodations, world-class dining, and unforgettable experiences. Rio offers luxury at a fraction of European prices with twice the energy."
+- **Excitement Hook**: "Dance until dawn at a street samba party, watch the sun rise over Christ the Redeemer, and sink your toes into Copacabana's warm sand—all while the rhythm of bossa nova fills the tropical air."
+- **Favorite City**: Rio de Janeiro
+- **Favorite Meal**: [ADD RESTAURANT NAME] (https://maps.app.goo.gl/[ADD_LINK])
+- **Description**: "Dance through streets alive with samba, explore the Amazon's green cathedral, and feel the warmth of a nation that celebrates life with unmatched passion."
+
+### 3. Belgium - Brussels Evening Ambiance
+**AI Video Generation Prompt**: "Atmospheric first-person POV walking through Brussels' historic cobblestone street at night, warm amber lighting from traditional tavern windows, rows of illuminated beer taps visible through glass, Gothic and Art Nouveau architecture facades, gentle rain creating reflections on wet cobblestones, cozy European night atmosphere, slow steady forward movement, cinematic travel video"
+- **Duration**: 25 seconds, seamless loop
+- **Mood**: Cozy, sophisticated, historic
+- **Overlay Text**: "Belgium - Timeless Charm in Every Corner"
+- **Value-to-Price Description**: "Belgium offers exceptional value for Western Europe. Premium chocolates, world-renowned beers, and Michelin-quality dining come at surprisingly reasonable prices. Brussels delivers grand architecture and cultural richness without the tourist markups of neighboring capitals."
+- **Excitement Hook**: "Wander medieval squares lit by gaslight, savor centuries-old brewing traditions in cozy taverns, and discover why this tiny nation produces the world's finest chocolates and over 1,500 varieties of beer."
+- **Favorite City**: Brussels
+- **Favorite Meal**: Trappist Beer at [BREWERY NAME] (https://maps.app.goo.gl/[ADD_LINK])
+- **Description**: "Discover medieval squares, world-renowned chocolates, and centuries-old brewing traditions in a country where art, history, and culinary excellence intertwine."
+
+### 4. Spain - Madrid's Artistic Soul
+**AI Video Generation Prompt**: "Artistic cinematic reveal of Madrid's Puerta del Sol plaza blending realistic and stylized elements, clock tower as focal point, flowing silhouettes of flamenco dancers overlaying the scene, warm terracotta red and golden color palette, swirling motion graphics suggesting music and dance, transition from day to night lighting, Spanish tile patterns and abstract guitar elements, dynamic passionate energy, artistic travel documentary style"
+- **Duration**: 30 seconds, seamless loop
+- **Mood**: Passionate, artistic, dynamic
+- **Overlay Text**: "Spain - Passion Painted in Sunlight"
+- **Tagline**: "Stunning architecture, tapas and wine, and a never-ending night of fun"
+- **Value-to-Price Description**: "Spain offers unbeatable value in Western Europe. World-class tapas, endless wine, and vibrant nightlife come at prices that'll make you smile. Madrid delivers museum-quality art, architectural wonders, and some of Europe's best dining without breaking the bank."
+- **Excitement Hook**: "Lose yourself in Gaudí's architectural fantasies, dance to fiery flamenco until dawn, and hop from tapas bar to tapas bar discovering why Spaniards believe every meal should be a celebration."
+- **Favorite City**: Madrid
+- **Favorite Meal**: BiBo by Dani García (https://maps.app.goo.gl/[ADD_LINK])
+- **Description**: "From Gaudí's architectural masterpieces to fiery flamenco rhythms, immerse yourself in a culture where every moment is lived with intensity and joy."
+
+### 5. Germany - Oktoberfest Celebration
+**AI Video Generation Prompt**: "Immersive Oktoberfest beer tent footage alternating between overhead bird's eye view and first-person participant perspective, packed long wooden tables with people in traditional Bavarian clothing, raised beer steins catching warm festive lighting, Bavarian blue and white checkered decorations, live band on stage in lederhosen, pretzels and celebration atmosphere, bokeh lighting effects, joyful communal energy, switching camera angles from aerial to ground level, professional event cinematography"
+- **Duration**: 40 seconds, seamless loop
+- **Mood**: Festive, communal, traditional
+- **Overlay Text**: "Germany - Tradition Meets Innovation"
+- **Value-to-Price Description**: "Germany delivers premium quality at fair prices. Excellent public transportation, affordable accommodations, and hearty meals make this an incredible value destination. Munich combines Bavarian charm with world-class museums and beer gardens where locals and travelers alike enjoy life without pretension."
+- **Excitement Hook**: "Raise a massive stein in a thousand-year-old beer hall, explore fairy-tale castles nestled in Alpine forests, and experience the infectious joy of Oktoberfest where strangers become friends after just one toast."
+- **Favorite City**: Munich
+- **Favorite Meal**: Apfelstrudel at [TRADITIONAL CAFÉ] (https://maps.app.goo.gl/[ADD_LINK])
+- **Description**: "Experience the precision of engineering, the depth of history, and the warmth of beer hall camaraderie in a nation that honors its past while shaping the future."
+
+## Layout Structure
+
+### Navigation
+- Fixed header with transparent background (becomes solid on scroll)
+- Logo/site title on left
+- Country links on right that smoothly scroll to each section
+- Hamburger menu for mobile
+
+### Each Country Section
+- Full-screen video background (with subtle dark overlay for readability)
+- Country name as large, bold headline
+- Tagline beneath (if applicable)
+- **Value-to-Price Ratio description** (2-3 sentences explaining why it's worth visiting)
+- **Excitement Hook** (compelling 2-3 sentences that make people want to book immediately)
+- **Favorite City** with map pin icon
+- **Favorite Meal** with clickable Google Maps link
+- Flag icon or small graphic accent
+- "Explore More" CTA button with hover effects
+
+### Footer Section
+- Contact information
+- Social media links
+- Copyright notice
+- Subtle background (no video)
+
+## Interactive Features
+- Scroll progress indicator
+- Parallax text movement (slower than scroll speed)
+- Video playback pauses when section is not in viewport (performance optimization)
+- Smooth scroll behavior with easing
+- Hover effects on CTAs (scale, glow, or color shift)
+
+## Accessibility
+- Alt text for all visual elements
+- Keyboard navigation support
+- Reduced motion option for users with motion sensitivity
+- Sufficient color contrast for text overlays
+- ARIA labels for navigation
+
+## Performance Optimization
+- Compress video files (target: under 5MB each)
+- Use HTML5 video with multiple format support (MP4, WebM)
+- Lazy load videos not in viewport
+- Optimize images and fonts
+- Minimize JavaScript bundle size
+
+## Deliverables
+1. **Five AI-generated video files** (MP4 format, optimized for web) based on the exact prompts above
+2. Fully functional React component with all 5 country sections using the AI videos as backgrounds
+3. Responsive styling (mobile-first approach)
+4. Smooth animations and transitions
+5. Clean, commented code
+6. README with setup instructions and video generation details
+
+---
+
+**Video Generation Note**: Use an AI video generation tool (such as Runway, Pika, or similar) to create the actual video files based on the detailed prompts provided for each country. These videos should be high-quality, cinematic, and optimized for web playback as full-screen backgrounds.
