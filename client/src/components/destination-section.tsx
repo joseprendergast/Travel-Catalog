@@ -28,7 +28,7 @@ export function DestinationSection({ destination, videoSrc }: DestinationSection
     <section 
       id={destination.id} 
       ref={ref}
-      className="relative h-screen w-full overflow-hidden snap-start flex items-center"
+      className="relative h-screen w-full overflow-hidden snap-start flex items-end pb-24 lg:items-center lg:pb-0"
     >
       {/* Background Video */}
       <div className="absolute inset-0 w-full h-full bg-black">
@@ -42,8 +42,7 @@ export function DestinationSection({ destination, videoSrc }: DestinationSection
           preload="auto"
         />
         {/* Subtle Overlay for text readability */}
-        <div className="absolute inset-0 bg-black/20" />
-        <div className="absolute inset-0 bg-gradient-to-r from-black/60 via-transparent to-transparent" />
+        <div className="absolute inset-0 bg-black/10" />
       </div>
 
       {/* Content Container */}
@@ -51,46 +50,56 @@ export function DestinationSection({ destination, videoSrc }: DestinationSection
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
           {/* Main Text Content */}
           <motion.div 
-            className="lg:col-span-8 space-y-6"
-            initial={{ opacity: 0, x: -50 }}
-            whileInView={{ opacity: 1, x: 0 }}
+            className="lg:col-span-10 space-y-6"
+            initial={{ opacity: 0, y: 50 }}
+            whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, ease: "easeOut" }}
             viewport={{ once: false }}
           >
-            <h2 className="text-7xl md:text-9xl font-serif font-bold text-white mb-2 tracking-tight">
-              {destination.country}
-            </h2>
-            <p className="text-2xl md:text-3xl text-white/90 font-light font-serif italic max-w-2xl">
-              {destination.title}
-            </p>
+            {/* Country Title with Background Highlight */}
+            <div>
+              <h2 className="text-7xl md:text-9xl font-serif font-bold text-white tracking-tight leading-none inline bg-black/40 backdrop-blur-sm px-4 py-2 decoration-clone box-decoration-clone">
+                {destination.country}
+              </h2>
+            </div>
             
-            <div className="pt-8 max-w-xl">
-              <p className="text-lg text-white/80 leading-relaxed">
-                {destination.description}
+            {/* Tagline with Background Highlight */}
+            <div>
+              <p className="text-2xl md:text-4xl text-white font-light font-serif italic inline bg-black/40 backdrop-blur-sm px-4 py-2 decoration-clone box-decoration-clone">
+                {destination.title}
               </p>
             </div>
+            
+            {/* Description Card */}
+            <div className="pt-8 max-w-2xl">
+              <div className="bg-black/40 backdrop-blur-md p-6 md:p-8 border-l-4 border-primary">
+                <p className="text-lg md:text-xl text-white leading-relaxed">
+                  {destination.description}
+                </p>
 
-            <div className="flex flex-col sm:flex-row gap-8 pt-8 text-white/90">
-              <div className="flex items-start gap-3">
-                <MapPin className="w-5 h-5 text-primary mt-1 shrink-0" />
-                <div>
-                  <span className="block text-xs uppercase tracking-widest text-white/50 mb-1">Favorite City</span>
-                  <span className="text-lg font-medium">{destination.favoriteCity}</span>
-                </div>
-              </div>
+                <div className="flex flex-col sm:flex-row gap-8 pt-6 mt-6 border-t border-white/10 text-white">
+                  <div className="flex items-center gap-3">
+                    <MapPin className="w-5 h-5 text-primary shrink-0" />
+                    <div>
+                      <span className="text-xs uppercase tracking-widest text-white/60 block mb-0.5">Favorite City</span>
+                      <span className="text-lg font-medium">{destination.favoriteCity}</span>
+                    </div>
+                  </div>
 
-              <div className="flex items-start gap-3">
-                <Utensils className="w-5 h-5 text-primary mt-1 shrink-0" />
-                <div>
-                  <span className="block text-xs uppercase tracking-widest text-white/50 mb-1">Must Try</span>
-                  <a 
-                    href={destination.favoriteMeal.link}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="text-lg font-medium hover:text-primary transition-colors border-b border-transparent hover:border-primary"
-                  >
-                    {destination.favoriteMeal.name}
-                  </a>
+                  <div className="flex items-center gap-3">
+                    <Utensils className="w-5 h-5 text-primary shrink-0" />
+                    <div>
+                      <span className="text-xs uppercase tracking-widest text-white/60 block mb-0.5">Must Try</span>
+                      <a 
+                        href={destination.favoriteMeal.link}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="text-lg font-medium hover:text-primary transition-colors"
+                      >
+                        {destination.favoriteMeal.name}
+                      </a>
+                    </div>
+                  </div>
                 </div>
               </div>
             </div>

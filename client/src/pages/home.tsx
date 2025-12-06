@@ -21,7 +21,6 @@ const videoMap: Record<string, string> = {
 export default function Home() {
   return (
     <div className="min-h-screen bg-black text-white selection:bg-primary selection:text-primary-foreground">
-      <Navbar />
       <NavigationDots />
       
       <main className="snap-y snap-mandatory h-screen overflow-y-scroll scroll-smooth">
